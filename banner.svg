@@ -18,7 +18,6 @@
         <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(216)" />
         <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(288)" />
       </g>
-      
       <circle cx="0" cy="0" r="2.2" fill="#9E3F57" />
       <circle cx="-1.5" cy="-1.5" r="0.7" fill="#F3E6EC" />
       <circle cx="1.6" cy="-1.2" r="0.7" fill="#F3E6EC" />
@@ -108,17 +107,17 @@
   <text x="58" y="226" fill="#EDE6EE" font-family="&#39;Courier New&#39;, monospace" font-size="14.5" font-weight="600">Information Systems Engineering · Ingeniería en Sistemas</text>
 
   
-  <rect x="58" y="246" width="236" height="34" fill="#2C182F" stroke="#B47A9A" stroke-width="2" />
-  <rect x="61" y="249" width="230" height="28" fill="none" stroke="#F3E6EC" stroke-width="0.8" stroke-opacity="0.45" />
-  <text x="74" y="268" fill="#F3E6EC" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="700">♥ DISPONIBLE · OPEN</text>
+  <rect x="58" y="246" width="292" height="34" fill="#2C182F" stroke="#B47A9A" stroke-width="2" />
+  <rect x="61" y="249" width="286" height="28" fill="none" stroke="#F3E6EC" stroke-width="0.8" stroke-opacity="0.45" />
+  <text x="73" y="267" fill="#F3E6EC" font-family="&#39;Courier New&#39;, monospace" font-size="11.5" font-weight="700">♥ OPEN TO OPPORTUNITIES · DISPONIBLE</text>
 
-  <rect x="306" y="246" width="136" height="34" fill="#1A1026" stroke="#7E4968" stroke-width="2" />
-  <rect x="309" y="249" width="130" height="28" fill="none" stroke="#B79AB4" stroke-width="0.8" stroke-opacity="0.4" />
-  <text x="323" y="268" fill="#B79AB4" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="700">HEREDIA, CR</text>
+  <rect x="360" y="246" width="122" height="34" fill="#1A1026" stroke="#7E4968" stroke-width="2" />
+  <rect x="363" y="249" width="116" height="28" fill="none" stroke="#B79AB4" stroke-width="0.8" stroke-opacity="0.4" />
+  <text x="383" y="267" fill="#B79AB4" font-family="&#39;Courier New&#39;, monospace" font-size="11.5" font-weight="700">HEREDIA, CR</text>
 
-  <rect x="454" y="246" width="74" height="34" fill="#2B0A12" stroke="#9E3F57" stroke-width="2" />
-  <rect x="457" y="249" width="68" height="28" fill="none" stroke="#C77D8B" stroke-width="0.8" stroke-opacity="0.45" />
-  <text x="476" y="268" fill="#F3E6EC" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="700">UNA</text>
+  <rect x="492" y="246" width="66" height="34" fill="#2B0A12" stroke="#9E3F57" stroke-width="2" />
+  <rect x="495" y="249" width="60" height="28" fill="none" stroke="#C77D8B" stroke-width="0.8" stroke-opacity="0.45" />
+  <text x="514" y="267" fill="#F3E6EC" font-family="&#39;Courier New&#39;, monospace" font-size="11.5" font-weight="700">UNA</text>
 
   
   <rect x="634" y="44" width="508" height="252" fill="#110B18" fill-opacity="0.94" stroke="#B47A9A" stroke-width="2" />
@@ -146,7 +145,6 @@
 
   
   <g opacity="0.9">
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="110 -25; 138 95; 98 220; 125 365" dur="10.5s" begin="-1.5s" repeatCount="indefinite" />
       <g>
@@ -155,7 +153,6 @@
       </g>
     </g>
 
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="235 -20; 205 105; 230 230; 195 360" dur="8.2s" begin="-4.2s" repeatCount="indefinite" />
       <g>
@@ -164,7 +161,6 @@
       </g>
     </g>
 
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="365 -25; 335 90; 365 215; 330 365" dur="11.5s" begin="-6.8s" repeatCount="indefinite" />
       <g>
@@ -173,7 +169,6 @@
       </g>
     </g>
 
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="485 -25; 515 100; 475 225; 505 365" dur="9.8s" begin="-3.1s" repeatCount="indefinite" />
       <g>
@@ -182,7 +177,6 @@
       </g>
     </g>
 
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="595 -20; 568 110; 592 235; 560 360" dur="7.8s" begin="-5.5s" repeatCount="indefinite" />
       <g>
@@ -191,7 +185,6 @@
       </g>
     </g>
 
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="640 -25; 618 105; 642 225; 615 365" dur="12s" begin="-8.4s" repeatCount="indefinite" />
       <g>
@@ -200,7 +193,6 @@
       </g>
     </g>
 
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="890 -20; 915 100; 885 225; 910 360" dur="9s" begin="-2.2s" repeatCount="indefinite" />
       <g>
@@ -209,7 +201,6 @@
       </g>
     </g>
 
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="1155 -25; 1125 95; 1152 220; 1120 365" dur="10.2s" begin="-4.9s" repeatCount="indefinite" />
       <g>
@@ -218,7 +209,6 @@
       </g>
     </g>
 
-    
     <g>
       <animateTransform attributeName="transform" type="translate" values="45 -20; 70 110; 40 230; 65 360" dur="8.6s" begin="-6.1s" repeatCount="indefinite" />
       <g>
