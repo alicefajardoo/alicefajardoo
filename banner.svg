@@ -1,52 +1,230 @@
 <svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1F5F63" stroke-width="0.6" stroke-opacity="0.22" />
+    <linearGradient id="sakuraBg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0E1A" />
+      <stop offset="55%" stop-color="#1A1026" />
+      <stop offset="100%" stop-color="#2B0A12" />
+    </linearGradient>
+    <pattern id="pixelGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#7E4968" stroke-width="0.6" stroke-opacity="0.18" />
     </pattern>
+
+    
+    <g id="sakuraBlossom">
+      <g fill="#F6C8DC" stroke="#B47A9A" stroke-width="0.6">
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" />
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(72)" />
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(144)" />
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(216)" />
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(288)" />
+      </g>
+      
+      <circle cx="0" cy="0" r="2.2" fill="#9E3F57" />
+      <circle cx="-1.5" cy="-1.5" r="0.7" fill="#F3E6EC" />
+      <circle cx="1.6" cy="-1.2" r="0.7" fill="#F3E6EC" />
+      <circle cx="0" cy="1.8" r="0.7" fill="#F3E6EC" />
+    </g>
+
+    
+    <g id="sakuraPetal">
+      <path d="M 0 -6 C 3.8 -4.5, 4.8 1.5, 0 6 C -4.2 2, -3.5 -3, -1.2 -5.5 L 0 -3.8 L 1.2 -5.5 Z" fill="#F3E6EC" fill-opacity="0.9" stroke="#C77D8B" stroke-width="0.5" />
+    </g>
   </defs>
 
   
-  <rect width="1200" height="340" rx="16" fill="#070A0D" />
-  <rect width="1200" height="340" rx="16" fill="url(#grid)" />
-  <rect x="1" y="1" width="1198" height="338" rx="15" stroke="#1F5F63" stroke-width="1.5" stroke-opacity="0.65" />
+  <rect width="1200" height="340" rx="14" fill="url(#sakuraBg)" />
+  <rect width="1200" height="340" rx="14" fill="url(#pixelGrid)" />
 
   
-  <path d="M 24 52 L 24 24 L 52 24" stroke="#4CA7A1" stroke-width="2.5" stroke-linecap="round" />
-  <path d="M 1148 24 L 1176 24 L 1176 52" stroke="#71A897" stroke-width="2.5" stroke-linecap="round" />
-  <path d="M 24 288 L 24 316 L 52 316" stroke="#71A897" stroke-width="2.5" stroke-linecap="round" />
-  <path d="M 1148 316 L 1176 316 L 1176 288" stroke="#4CA7A1" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 0 295 Q 160 225, 340 285 T 700 275 T 1040 245 T 1200 285" fill="none" stroke="#9E3F57" stroke-width="1.3" stroke-opacity="0.45" />
+  <path d="M 0 310 Q 170 245, 350 300 T 710 290 T 1050 262 T 1200 300" fill="none" stroke="#7E4968" stroke-width="1.2" stroke-opacity="0.4" />
+  <path d="M 0 325 Q 180 265, 360 315 T 720 305 T 1060 280 T 1200 315" fill="none" stroke="#B47A9A" stroke-width="1" stroke-opacity="0.3" />
+  <path d="M 90 265 L 60 340 M 180 255 L 165 340 M 270 270 L 275 340 M 450 285 L 440 340 M 560 272 L 570 340 M 960 255 L 950 340 M 1080 252 L 1095 340" stroke="#9E3F57" stroke-width="0.9" stroke-opacity="0.28" />
 
   
-  <text x="64" y="74" fill="#4CA7A1" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="18" font-weight="600">&gt; hello world, I am</text>
-  <text x="64" y="138" fill="#ECF3E9" font-family="&#39;Segoe UI&#39;, system-ui, sans-serif" font-size="52" font-weight="800">Alice Fajardo</text>
-  <text x="64" y="196" fill="#4CA7A1" font-family="&#39;Segoe UI&#39;, system-ui, sans-serif" font-size="52" font-weight="800">Zaldivar</text>
-  <text x="64" y="234" fill="#B6D8C7" font-family="&#39;Segoe UI&#39;, system-ui, sans-serif" font-size="16">Information Systems Engineering · Ingeniería en Sistemas</text>
+  <circle cx="95" cy="36" r="1.8" fill="#F3E6EC">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="420" cy="42" r="2.2" fill="#B47A9A">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="595" cy="54" r="1.8" fill="#EDE6EE">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="350" cy="32" r="1.5" fill="#C77D8B">
+    <animate attributeName="opacity" values="0.8;0.15;0.8" dur="3.1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1165" cy="72" r="2" fill="#F3E6EC">
+    <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+
+  <path d="M 585 88 L 588 99 L 599 102 L 588 105 L 585 116 L 582 105 L 571 102 L 582 99 Z" fill="#F3E6EC">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite" />
+  </path>
+  <path d="M 412 125 L 414 132 L 421 134 L 414 136 L 412 143 L 410 136 L 403 134 L 410 132 Z" fill="#B47A9A">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.9s" repeatCount="indefinite" />
+  </path>
 
   
-  <rect x="64" y="260" width="264" height="32" rx="16" fill="#0D2B36" stroke="#4CA7A1" stroke-width="1" />
-  <circle cx="82" cy="276" r="4.5" fill="#A6D6C9" />
-  <text x="95" y="281" fill="#ECF3E9" font-family="&#39;Segoe UI&#39;, system-ui, sans-serif" font-size="12.5" font-weight="600">Open to opportunities · Disponible</text>
-
-  <rect x="340" y="260" width="116" height="32" rx="16" fill="#0D1414" stroke="#336B5C" stroke-width="1" />
-  <text x="362" y="281" fill="#B6D8C7" font-family="&#39;Segoe UI&#39;, system-ui, sans-serif" font-size="12.5">Heredia, CR</text>
-
-  <rect x="468" y="260" width="68" height="32" rx="16" fill="#0D1414" stroke="#336B5C" stroke-width="1" />
-  <text x="488" y="281" fill="#E6D6EA" font-family="&#39;Segoe UI&#39;, system-ui, sans-serif" font-size="12.5" font-weight="600">UNA</text>
+  <rect x="2" y="2" width="1196" height="336" rx="12" stroke="#7E4968" stroke-width="2" />
+  <rect x="8" y="8" width="1184" height="324" rx="8" stroke="#4B2A46" stroke-width="1" />
 
   
-  <rect x="640" y="48" width="496" height="244" rx="12" fill="#040608" stroke="#336B5C" stroke-width="1.5" />
-  <line x1="640" y1="82" x2="1136" y2="82" stroke="#1F5F63" stroke-width="1" />
-  <circle cx="664" cy="65" r="5.5" fill="#E6D6EA" />
-  <circle cx="682" cy="65" r="5.5" fill="#71A897" />
-  <circle cx="700" cy="65" r="5.5" fill="#4CA7A1" />
-  <text x="862" y="70" fill="#71A897" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="13">~/alice</text>
+  <text x="58" y="60" fill="#C77D8B" font-family="&#39;Courier New&#39;, monospace" font-size="15.5" font-weight="700" letter-spacing="2">✦ PLAYER 26 · WELCOME ✦</text>
 
-  <text x="666" y="114" fill="#71A897" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="15">$ whoami</text>
-  <text x="666" y="138" fill="#ECF3E9" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="15">alice · systems engineering @ UNA</text>
+  
+  <g>
+    <path transform="translate(6, 6)" fill="#2B0A12" d="M58 78h50v16H58Z M58 94h20v44H58Z M88 94h20v44H88Z M78 104h10v14H78Z M118 78h20v60h-20Z M138 120h26v18h-26Z M174 78h26v60h-26Z M210 78h50v18h-50Z M210 96h20v24h-20Z M210 120h50v18h-50Z M270 78h20v60h-20Z M290 78h30v16h-30Z M290 102h24v12h-24Z M290 122h30v16h-30Z" />
+    <path transform="translate(3, 3)" fill="#7E4968" d="M58 78h50v16H58Z M58 94h20v44H58Z M88 94h20v44H88Z M78 104h10v14H78Z M118 78h20v60h-20Z M138 120h26v18h-26Z M174 78h26v60h-26Z M210 78h50v18h-50Z M210 96h20v24h-20Z M210 120h50v18h-50Z M270 78h20v60h-20Z M290 78h30v16h-30Z M290 102h24v12h-24Z M290 122h30v16h-30Z" />
+    <path fill="#F3E6EC" d="M58 78h50v16H58Z M58 94h20v44H58Z M88 94h20v44H88Z M78 104h10v14H78Z M118 78h20v60h-20Z M138 120h26v18h-26Z M174 78h26v60h-26Z M210 78h50v18h-50Z M210 96h20v24h-20Z M210 120h50v18h-50Z M270 78h20v60h-20Z M290 78h30v16h-30Z M290 102h24v12h-24Z M290 122h30v16h-30Z" />
+    <path fill="#1A1026" d="M72 78h4v6h-4Z M134 102h4v4h-4Z M186 78h4v7h-4Z M232 132h4v6h-4Z M282 96h8v3h-8Z" />
+  </g>
 
-  <text x="666" y="176" fill="#71A897" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="15">$ cat focus.txt</text>
-  <text x="666" y="200" fill="#A6D6C9" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="15">full-stack · data · ai · it</text>
+  
+  <g>
+    <path transform="translate(5, 5)" fill="#1A1026" d="M58 148h16v48H58Z M74 148h24v14H74Z M74 168h18v12H74Z M106 148h40v14h-40Z M106 162h16v34h-16Z M130 162h16v34h-16Z M122 170h8v10h-8Z M178 148h16v48h-16Z M154 182h24v14h-24Z M154 172h14v10h-14Z M202 148h40v14h-40Z M202 162h16v34h-16Z M226 162h16v34h-16Z M218 170h8v10h-8Z M250 148h16v48h-16Z M266 148h24v13h-24Z M274 161h16v14h-16Z M266 168h8v7h-8Z M274 181h16v15h-16Z M268 178h6v8h-6Z M298 148h16v48h-16Z M314 148h18v14h-18Z M314 182h18v14h-18Z M324 156h14v32h-14Z M346 148h40v14h-40Z M346 182h40v14h-40Z M346 162h16v20h-16Z M370 162h16v20h-16Z" />
+    <path transform="translate(2.5, 2.5)" fill="#6E1D2F" d="M58 148h16v48H58Z M74 148h24v14H74Z M74 168h18v12H74Z M106 148h40v14h-40Z M106 162h16v34h-16Z M130 162h16v34h-16Z M122 170h8v10h-8Z M178 148h16v48h-16Z M154 182h24v14h-24Z M154 172h14v10h-14Z M202 148h40v14h-40Z M202 162h16v34h-16Z M226 162h16v34h-16Z M218 170h8v10h-8Z M250 148h16v48h-16Z M266 148h24v13h-24Z M274 161h16v14h-16Z M266 168h8v7h-8Z M274 181h16v15h-16Z M268 178h6v8h-6Z M298 148h16v48h-16Z M314 148h18v14h-18Z M314 182h18v14h-18Z M324 156h14v32h-14Z M346 148h40v14h-40Z M346 182h40v14h-40Z M346 162h16v20h-16Z M370 162h16v20h-16Z" />
+    <path fill="#C77D8B" d="M58 148h16v48H58Z M74 148h24v14H74Z M74 168h18v12H74Z M106 148h40v14h-40Z M106 162h16v34h-16Z M130 162h16v34h-16Z M122 170h8v10h-8Z M178 148h16v48h-16Z M154 182h24v14h-24Z M154 172h14v10h-14Z M202 148h40v14h-40Z M202 162h16v34h-16Z M226 162h16v34h-16Z M218 170h8v10h-8Z M250 148h16v48h-16Z M266 148h24v13h-24Z M274 161h16v14h-16Z M266 168h8v7h-8Z M274 181h16v15h-16Z M268 178h6v8h-6Z M298 148h16v48h-16Z M314 148h18v14h-18Z M314 182h18v14h-18Z M324 156h14v32h-14Z M346 148h40v14h-40Z M346 182h40v14h-40Z M346 162h16v20h-16Z M370 162h16v20h-16Z" />
+    <path fill="#1A1026" d="M84 148h3v5h-3Z M118 190h3v6h-3Z M216 148h3v5h-3Z M250 172h6v3h-6Z M364 190h3v6h-3Z" />
+  </g>
 
-  <text x="666" y="238" fill="#71A897" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="15">$ ./status --lang</text>
-  <text x="666" y="262" fill="#E6D6EA" font-family="&#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="15">español (nativo) · english (B2)</text>
+  
+  <g>
+    <path fill="#171422" d="M459 92h7v7h-7Z M536 92h7v7h-7Z M452 99h21v7h-21Z M529 99h21v7h-21Z M452 106h28v7h-28Z M522 106h28v7h-28Z M452 113h35v7h-35Z M515 113h35v7h-35Z M452 120h98v49h-98Z M459 169h84v7h-84Z M466 176h70v7h-70Z M459 183h84v14h-84Z" />
+    <path fill="#F7D59C" d="M459 106h7v7h-7Z M459 113h14v7h-14Z" />
+    <path fill="#E59E73" d="M466 106h7v7h-7Z M473 113h7v7h-7Z M522 113h7v7h-7Z" />
+    <path fill="#B47A9A" d="M529 99h14v7h-14Z M522 106h28v7h-28Z M529 113h14v7h-14Z" />
+    <path fill="#F3E6EC" d="M536 106h7v7h-7Z" />
+    <path fill="#09070D" d="M466 134h21v7h-21Z M515 134h21v7h-21Z" />
+    <path fill="#F7E39C" d="M466 141h21v7h-21Z M515 141h21v7h-21Z" />
+    <path fill="#09070D" d="M473 141h7v7h-7Z M522 141h7v7h-7Z" />
+    <path fill="#E59E73" d="M466 148h21v4h-21Z M515 148h21v4h-21Z M494 155h14v6h-14Z" />
+    <path fill="#7E4968" d="M443 155h9v5h-9Z M550 155h9v5h-9Z M445 163h7v4h-7Z M550 163h7v4h-7Z" />
+    <path fill="#9E3F57" d="M473 183h56v6h-56Z" />
+    <path fill="#F7E39C" d="M498 189h6v6h-6Z" />
+  </g>
+
+  
+  <text x="58" y="226" fill="#EDE6EE" font-family="&#39;Courier New&#39;, monospace" font-size="14.5" font-weight="600">Information Systems Engineering · Ingeniería en Sistemas</text>
+
+  
+  <rect x="58" y="246" width="236" height="34" fill="#2C182F" stroke="#B47A9A" stroke-width="2" />
+  <rect x="61" y="249" width="230" height="28" fill="none" stroke="#F3E6EC" stroke-width="0.8" stroke-opacity="0.45" />
+  <text x="74" y="268" fill="#F3E6EC" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="700">♥ DISPONIBLE · OPEN</text>
+
+  <rect x="306" y="246" width="136" height="34" fill="#1A1026" stroke="#7E4968" stroke-width="2" />
+  <rect x="309" y="249" width="130" height="28" fill="none" stroke="#B79AB4" stroke-width="0.8" stroke-opacity="0.4" />
+  <text x="323" y="268" fill="#B79AB4" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="700">HEREDIA, CR</text>
+
+  <rect x="454" y="246" width="74" height="34" fill="#2B0A12" stroke="#9E3F57" stroke-width="2" />
+  <rect x="457" y="249" width="68" height="28" fill="none" stroke="#C77D8B" stroke-width="0.8" stroke-opacity="0.45" />
+  <text x="476" y="268" fill="#F3E6EC" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="700">UNA</text>
+
+  
+  <rect x="634" y="44" width="508" height="252" fill="#110B18" fill-opacity="0.94" stroke="#B47A9A" stroke-width="2" />
+  <rect x="638" y="48" width="500" height="244" fill="none" stroke="#4B2A46" stroke-width="1" />
+
+  
+  <rect x="634" y="44" width="508" height="34" fill="#2C182F" stroke="#B47A9A" stroke-width="2" />
+  <text x="652" y="66" fill="#F3E6EC" font-family="&#39;Courier New&#39;, monospace" font-size="13.5" font-weight="700">★ ~/alice_profile.exe</text>
+  <text x="1058" y="66" fill="#C77D8B" font-family="&#39;Courier New&#39;, monospace" font-size="13.5" font-weight="700">[_][□][×]</text>
+
+  
+  <text x="658" y="112" fill="#C77D8B" font-family="&#39;Courier New&#39;, monospace" font-size="14.5" font-weight="700">&gt; CLASS:</text>
+  <text x="658" y="134" fill="#F3E6EC" font-family="&#39;Courier New&#39;, monospace" font-size="14.5">Systems Engineering @ UNA</text>
+
+  <text x="658" y="170" fill="#B47A9A" font-family="&#39;Courier New&#39;, monospace" font-size="14.5" font-weight="700">&gt; QUEST:</text>
+  <text x="658" y="192" fill="#EDE6EE" font-family="&#39;Courier New&#39;, monospace" font-size="14.5">Full-Stack &amp; Software Dev</text>
+
+  <text x="658" y="228" fill="#C77D8B" font-family="&#39;Courier New&#39;, monospace" font-size="14.5" font-weight="700">&gt; STATS:</text>
+  <text x="658" y="250" fill="#B79AB4" font-family="&#39;Courier New&#39;, monospace" font-size="14.5">Scrum (SFC) · ES / EN (B2)</text>
+
+  <text x="658" y="280" fill="#9E3F57" font-family="&#39;Courier New&#39;, monospace" font-size="13.5" font-weight="700">[■■■■■■■■■■] 100% READY</text>
+  <rect x="875" y="268" width="9" height="14" fill="#B47A9A">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <g opacity="0.9">
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="110 -25; 138 95; 98 220; 125 365" dur="10.5s" begin="-1.5s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite" />
+        <use href="#sakuraBlossom" transform="scale(0.95)" />
+      </g>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="235 -20; 205 105; 230 230; 195 360" dur="8.2s" begin="-4.2s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6.5s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" transform="scale(1.1)" />
+      </g>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="365 -25; 335 90; 365 215; 330 365" dur="11.5s" begin="-6.8s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="9.5s" repeatCount="indefinite" />
+        <use href="#sakuraBlossom" transform="scale(0.82)" />
+      </g>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="485 -25; 515 100; 475 225; 505 365" dur="9.8s" begin="-3.1s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7.5s" repeatCount="indefinite" />
+        <use href="#sakuraBlossom" transform="scale(1.05)" />
+      </g>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="595 -20; 568 110; 592 235; 560 360" dur="7.8s" begin="-5.5s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.8s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" transform="scale(1.15)" />
+      </g>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="640 -25; 618 105; 642 225; 615 365" dur="12s" begin="-8.4s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="10s" repeatCount="indefinite" />
+        <use href="#sakuraBlossom" transform="scale(0.78)" />
+      </g>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="890 -20; 915 100; 885 225; 910 360" dur="9s" begin="-2.2s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="7s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" transform="scale(0.95)" />
+      </g>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="1155 -25; 1125 95; 1152 220; 1120 365" dur="10.2s" begin="-4.9s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8.5s" repeatCount="indefinite" />
+        <use href="#sakuraBlossom" transform="scale(1)" />
+      </g>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="45 -20; 70 110; 40 230; 65 360" dur="8.6s" begin="-6.1s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6.2s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" transform="scale(1)" />
+      </g>
+    </g>
+  </g>
 </svg>
