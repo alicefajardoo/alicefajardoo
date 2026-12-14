@@ -2,13 +2,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alice-fajardo-zaldivar-87089323b">
-    <img src="https://img.shields.io/badge/LinkedIn-1F5F63?style=for-the-badge&logo=linkedin&logoColor=ECF3E9" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-6E1D2F?style=for-the-badge&logo=linkedin&logoColor=F3E6EC" alt="LinkedIn" />
   </a>
   <a href="mailto:alicefajardo35@gmail.com">
-    <img src="https://img.shields.io/badge/Email-336B5C?style=for-the-badge&logo=gmail&logoColor=ECF3E9" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-7E4968?style=for-the-badge&logo=gmail&logoColor=F3E6EC" alt="Email" />
   </a>
   <a href="https://drive.google.com/drive/folders/1abdGAXt3EJx-TSpjrEvH2urXNxz3brb_?usp=sharing">
-    <img src="https://img.shields.io/badge/Resume%20%2F%20CV-4CA7A1?style=for-the-badge&logo=readthedocs&logoColor=070A0D" alt="Resume / CV" />
+    <img src="https://img.shields.io/badge/Resume%20%2F%20CV-B47A9A?style=for-the-badge&logo=readthedocs&logoColor=1A1026" alt="Resume / CV" />
   </a>
 </p>
 
