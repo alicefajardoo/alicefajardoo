@@ -25,12 +25,37 @@
 
 ## Tech stack
 
-- **Languages:** PHP, Java, C++, JavaScript, Python
-- **Frameworks & Web:** Laravel, Spring Boot, React, HTML5, CSS3
-- **Databases:** MySQL, Oracle Database, Microsoft SQL Server
-- **Architecture & Tools:** MVC, MVVM, Clean Architecture, Layered Architecture, Git, GitHub, Azure DevOps, Agile / Scrum
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-4B2A46?style=for-the-badge&logo=php&logoColor=F3E6EC" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-6E1D2F?style=for-the-badge&logo=openjdk&logoColor=F3E6EC" alt="Java" />
+  <img src="https://img.shields.io/badge/C++-7E4968?style=for-the-badge&logo=cplusplus&logoColor=F3E6EC" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-9E3F57?style=for-the-badge&logo=javascript&logoColor=F3E6EC" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-B47A9A?style=for-the-badge&logo=python&logoColor=1A1026" alt="Python" />
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-6E1D2F?style=for-the-badge&logo=laravel&logoColor=F3E6EC" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-4B2A46?style=for-the-badge&logo=springboot&logoColor=F3E6EC" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/React-7E4968?style=for-the-badge&logo=react&logoColor=F3E6EC" alt="React" />
+  <img src="https://img.shields.io/badge/HTML5-9E3F57?style=for-the-badge&logo=html5&logoColor=F3E6EC" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-B47A9A?style=for-the-badge&logo=css3&logoColor=1A1026" alt="CSS3" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-4B2A46?style=for-the-badge&logo=mysql&logoColor=F3E6EC" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Oracle-6E1D2F?style=for-the-badge&logo=oracle&logoColor=F3E6EC" alt="Oracle Database" />
+  <img src="https://img.shields.io/badge/SQL%20Server-7E4968?style=for-the-badge&logo=microsoftsqlserver&logoColor=F3E6EC" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/Git-9E3F57?style=for-the-badge&logo=git&logoColor=F3E6EC" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-4B2A46?style=for-the-badge&logo=github&logoColor=F3E6EC" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps-7E4968?style=for-the-badge&logo=azuredevops&logoColor=F3E6EC" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Scrum-B47A9A?style=for-the-badge&logo=scrumalliance&logoColor=1A1026" alt="Scrum" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Architecture-MVC%20%C2%B7%20MVVM%20%C2%B7%20Clean%20%C2%B7%20Layered-2C182F?style=for-the-badge&labelColor=6E1D2F" alt="Architecture" />
+</p>
+
+![Sakura Divider](./divider.svg)
 
 ## Sobre mí
 
@@ -45,3 +70,12 @@
 - **Frameworks y Web:** Laravel, Spring Boot, React, HTML5, CSS3
 - **Bases de datos:** MySQL, Oracle Database, Microsoft SQL Server
 - **Arquitectura y Herramientas:** MVC, MVVM, Clean Architecture, Layered Architecture, Git, GitHub, Azure DevOps, Agile / Scrum
+
+![Sakura Divider](./divider.svg)
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=alicefajardoo&show_icons=true&bg_color=110B18&title_color=F3E6EC&text_color=EDE6EE&icon_color=B47A9A&border_color=7E4968" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alicefajardoo&layout=compact&bg_color=110B18&title_color=F3E6EC&text_color=EDE6EE&icon_color=B47A9A&border_color=7E4968" height="165" alt="Top Languages" />
+</p>
