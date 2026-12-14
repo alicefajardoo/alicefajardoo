@@ -1,0 +1,53 @@
+<svg width="1200" height="48" viewBox="0 0 1200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGrad" x1="0" y1="24" x2="1200" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7E4968" stop-opacity="0" />
+      <stop offset="20%" stop-color="#7E4968" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#B47A9A" stop-opacity="1" />
+      <stop offset="80%" stop-color="#9E3F57" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#9E3F57" stop-opacity="0" />
+    </linearGradient>
+
+    <g id="miniSakura">
+      <g fill="#F6C8DC" stroke="#B47A9A" stroke-width="0.6">
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" />
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(72)" />
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(144)" />
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(216)" />
+        <path d="M 0 -2 C -4.5 -5.5, -6.5 -11, -2.2 -13.5 L 0 -10.5 L 2.2 -13.5 C 6.5 -11, 4.5 -5.5, 0 -2 Z" transform="rotate(288)" />
+      </g>
+      <circle cx="0" cy="0" r="2.2" fill="#9E3F57" />
+    </g>
+  </defs>
+
+  
+  <line x1="40" y1="24" x2="1160" y2="24" stroke="url(#lineGrad)" stroke-width="1.5" />
+
+  
+  <path d="M 320 14 L 322 21 L 329 23 L 322 25 L 320 32 L 318 25 L 311 23 L 318 21 Z" fill="#F3E6EC">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" repeatCount="indefinite" />
+  </path>
+  <path d="M 880 14 L 882 21 L 889 23 L 882 25 L 880 32 L 878 25 L 871 23 L 878 21 Z" fill="#C77D8B">
+    <animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite" />
+  </path>
+
+  
+  <g transform="translate(480, 24)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
+      <use href="#miniSakura" transform="scale(0.85)" />
+    </g>
+  </g>
+  <g transform="translate(600, 24)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite" />
+      <use href="#miniSakura" transform="scale(1.05)" />
+    </g>
+  </g>
+  <g transform="translate(720, 24)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
+      <use href="#miniSakura" transform="scale(0.85)" />
+    </g>
+  </g>
+</svg>
